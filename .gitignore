@@ -7,6 +7,12 @@ backend/node_modules/
 .env
 backend/.env
 frontend/.env
+*.env
+# Allow the example template (safe to commit - no real passwords)
+!backend/.env.example
+
+# Uploaded files
+backend/uploads/
 
 # Build output
 frontend/dist/
